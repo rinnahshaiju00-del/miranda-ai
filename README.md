@@ -1,5 +1,5 @@
 :::writing{variant="document" id="83172"}
-# Miranda AI 🌿
+# Miranda AI 
 
 An interactive conversational AI voice assistant that combines generative AI, natural speech synthesis and an animated, nature-inspired interface.
 
