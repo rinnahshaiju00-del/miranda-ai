@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Miranda AI — an ethereal conversational voice assistant inspired by nature and technology.">
+
+    <title>Miranda AI | A Little More Human</title>
+
+    <meta name="theme-color" content="#14271f">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="assistant">
+
+        <!-- HEADER -->
+
+        <header>
+            <div class="brand">
+                miranda<span>.ai</span>
+            </div>
+
+            <div class="status" role="status">
+                <span class="status-dot"></span>
+                <span id="status">Ready</span>
+            </div>
+        </header>
+
+
+        <!-- WELCOME SECTION -->
+
+        <section class="hero">
+            <p class="eyebrow">A LITTLE MORE HUMAN</p>
+
+            <h1>Hello, wanderer.</h1>
+
+            <p>What shall we explore today?</p>
+        </section>
+
+
+        <!-- MIRANDA'S ENVIRONMENT -->
+
+        <div class="orb-container" aria-hidden="true">
+
+            <!-- Futuristic orbital rings -->
+
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+
+
+            <!-- Floating golden fireflies -->
+
+            <div class="fireflies">
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+            </div>
+
+
+            <!-- Miranda's animated spirit -->
+
+            <div class="orb idle" id="orb">
+
+                <div class="spirit">
+
+                    <div class="shine"></div>
+
+                    <div class="face">
+
+                        <div class="eyes">
+                            <span class="eye"></span>
+                            <span class="eye"></span>
+                        </div>
+
+                        <div class="cheek left"></div>
+                        <div class="cheek right"></div>
+
+                        <div class="mouth"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Floating shadow -->
+
+            <div class="spirit-shadow"></div>
+
+        </div>
+
+
+        <!-- ACTIVITY INDICATOR -->
+
+        <p id="instruction" aria-live="polite">
+            Here with you
+        </p>
+
+
+        <!-- VOICE CONTROLS -->
+
+        <section class="controls">
+
+            <button id="mic-btn" type="button">
+                <svg
+                    width="15"
+                    height="15"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    style="vertical-align: middle; margin-right: 5px;"
+                >
+                    <rect x="9" y="2" width="6" height="13" rx="3"/>
+                    <path d="M5 10v2a7 7 0 0 0 14 0v-2"/>
+                    <path d="M12 19v3"/>
+                    <path d="M8 22h8"/>
+                </svg>
+
+                Start speaking
+            </button>
+
+            <button id="stop-btn" type="button">
+                Stop
+            </button>
+
+        </section>
+
+
+        <!-- CONVERSATION WINDOW -->
+
+        <section
+            class="conversation"
+            id="conversation"
+            role="log"
+            aria-live="polite"
+            aria-label="Conversation with Miranda"
+        >
+
+            <div class="message bot">
+
+                <small>MIRANDA</small>
+
+                <p>
+                    Hello, wanderer. I'm Miranda.
+                    Whether you're curious about something,
+                    have an idea to explore, or simply feel
+                    like talking, I'm here.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- TEXT INPUT -->
+
+        <form id="text-form">
+
+            <input
+                type="text"
+                id="text-input"
+                placeholder="Tell me what's on your mind..."
+                aria-label="Your message to Miranda"
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" aria-label="Send message">
+
+                <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    style="vertical-align: middle;"
+                >
+                    <path d="M22 2L7 17"/>
+                    <path d="M22 2L15 22L7 17L2 9L22 2Z"/>
+                </svg>
+
+            </button>
+
+        </form>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+            MIRANDA AI &middot; WHERE NATURE MEETS INTELLIGENCE
+        </footer>
+
+    </main>
+
+
+    <!-- APPLICATION LOGIC -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
